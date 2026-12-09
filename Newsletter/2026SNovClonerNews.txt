@@ -1,0 +1,14 @@
+2026SNovClonerNews.txt
+
+The latest we have ever been for end of month news!
+
+Cursed deadlines, all GPTs must migrate to plugins by 11 Dec 2026. Mine are all migrated but need work to make them public. This is annoying as a few of them appear to have regular users.
+
+Been distracted by eee pc news. A linux graphics driver has appeared for the n2600 cedarview chip in the eee pc x101ch. I've also given them a modded firmare for 64 bit - that's the easy part. The hard part is making a linux that can still run in 1 GB of ram. Easier with AI to help with custom small kernels.
+
+Amphi has data on Purity Metaphor overuse in **system prompts**.
+
+Semantic map work is on hold.
+
+What in next?
+Jules
