@@ -6,7 +6,7 @@ There is a paper some where, Nightmare on LLM Street, about how LLM don't unders
 
 Been a robot this month, just hitting 'next' on the bot making semantic maps which take multiple turns to complete, rarely chat to the chatbot nowadays.
 
-Basic structrure of semantic map:
+Basic structure of semantic map:
 
 LOC  H32  WHAT  NNN  SNAKE  FIND
 
