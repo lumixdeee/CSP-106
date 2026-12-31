@@ -4,7 +4,7 @@ Happy New Year!
 
 2025 started unexpectedly with mogri and the birth of this repo, then 2026 was the year of writing the robot which ended with the great GPT cull and ressurection as plugins, which can't easily be made public - you have to submit test results.
 Force me to test plugins? I end up debian testing software instead. Why? Because I keep making it.
-32 bit LMDE continuation. Mate 1.20, trying to get polo and wayland working *32 bit*, new deadbeef v 0.7.2 with GTK 2.0 dep removed, a few replacements for otherwise heavier or larger apps. Surfaptic teaser on main lumixdeee repo in the eee folder :)
+32 bit LMDE continuation. Mate 1.29, trying to get polo and wayland working *32 bit*, new deadbeef v 0.7.2 with GTK 2.0 dep removed, a few replacements for otherwise heavier or larger apps. Surfaptic teaser on main lumixdeee repo in the eee folder :)
 Look forward to:
 Elf-Disk-Utility
 SurfMenu
